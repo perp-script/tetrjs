@@ -1,3 +1,5 @@
+### NOTE NOTE NOTE this is not mine Obviously. i cloned t for personal use
+
 #tetr.js
 
 ### Default Controls:
